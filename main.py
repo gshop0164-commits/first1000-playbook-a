@@ -8,8 +8,8 @@ import os
 TEXT = (
     "Day 1: pick one service - missed-call text-back for dentists, salons and "
     "plumbers. Your AI agent finds 120 local businesses on Google Maps with no "
-    "after-hours reply, scores them by review count, and drafts a personal "
-    "3-line pitch for each. Day 2-3: send 40 pitches a day by email and "
+    "after-hours reply, ranks them by review count and missed-call clues, and "
+    "drafts a personal 3-line pitch for each. Day 2-3: send 40 pitches a day by email and "
     "Instagram DM; the agent logs replies and books 15-minute demo calls. "
     "Offer: $250 setup + $49/month to answer missed calls by text and book the "
     "job. Close 4 of 100 pitches (4% is normal for warm local outreach). "
